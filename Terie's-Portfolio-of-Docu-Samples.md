@@ -3,7 +3,10 @@
 Here is my documentation.
 
 
-| 
+Here is an image
+
+![sequoia](https://github.com/TerieAGrant/user-assistance-terie/blob/main/among-giants-1375605-1600x1200.jpg)
+
 
 | column 1 | column 2 | column 3 |
 --- | --- | --- |
